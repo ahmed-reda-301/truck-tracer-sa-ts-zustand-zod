@@ -1,46 +1,246 @@
-# Getting Started with Create React App
+# 🚛 نظام تتبع الشاحنات - Truck Tracer SA
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+نظام إدارة وتتبع الشاحنات المتقدم مبني بأحدث التقنيات لإدارة أسطول النقل بكفاءة عالية.
 
-## Available Scripts
+## ✨ الميزات الرئيسية
 
-In the project directory, you can run:
+### 🔐 نظام المصادقة والأمان
+- **تسجيل دخول آمن** مع تشفير كلمات المرور
+- **أدوار مستخدمين متعددة**: مدير النظام، مدير العمليات، سائق
+- **حماية الصفحات** بناءً على صلاحيات المستخدم
+- **جلسات آمنة** مع إمكانية "تذكرني"
 
-### `npm start`
+### 📊 لوحة التحكم الذكية
+- **إحصائيات فورية** للرحلات والإيرادات
+- **رسوم بيانية تفاعلية** لتحليل الأداء
+- **تنبيهات ذكية** للأحداث المهمة
+- **خط زمني للأنشطة** الحديثة
+- **مؤشرات الأداء الرئيسية** (KPIs)
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+### 🗺️ نظام الخرائط المتقدم
+- **تتبع فوري** لمواقع الشاحنات
+- **عرض المسارات** مع Google Maps
+- **علامات ملونة** حسب حالة الرحلة
+- **معلومات تفصيلية** عند النقر على العلامات
+- **فلترة الرحلات** حسب الحالة
+- **عناصر تحكم متقدمة** للخريطة
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+### 🚚 إدارة الرحلات الشاملة
+- **إنشاء رحلات جديدة** بنماذج ذكية
+- **تتبع حالة الرحلات** (مجدولة، جارية، مكتملة، ملغاة)
+- **إدارة البضائع** مع أنواع مختلفة
+- **حساب التكاليف** والمسافات تلقائياً
+- **تحديث الحالة** في الوقت الفعلي
 
-### `npm test`
+### 🚛 إدارة الأسطول
+- **قاعدة بيانات الشاحنات** مع تفاصيل شاملة
+- **متابعة حالة الشاحنات** (متاحة، قيد الاستخدام، صيانة)
+- **مراقبة مستوى الوقود** والمسافة المقطوعة
+- **جدولة الصيانة** الدورية
+- **تخصيص السائقين** للشاحنات
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### 👥 إدارة السائقين
+- **ملفات شخصية شاملة** للسائقين
+- **تتبع الأداء** والتقييمات
+- **إدارة الرخص** مع تنبيهات الانتهاء
+- **إحصائيات الرحلات** لكل سائق
+- **تتبع الخبرة** وسنوات العمل
 
-### `npm run build`
+### 🏢 إدارة العملاء
+- **قاعدة بيانات العملاء** المتكاملة
+- **تصنيف العملاء** (عادي، VIP)
+- **تتبع الإنفاق** والرصيد
+- **المسارات المفضلة** لكل عميل
+- **تحليل سلوك العملاء**
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### 📈 التقارير والتحليلات
+- **تقارير مالية** مفصلة
+- **تحليل الأداء** الشهري والسنوي
+- **رسوم بيانية تفاعلية** متعددة الأنواع
+- **تصدير التقارير** بصيغ مختلفة (PDF, Excel, CSV)
+- **مؤشرات الأداء الرئيسية** (KPIs)
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### ⚙️ إعدادات النظام
+- **إعدادات الشركة** والمعلومات الأساسية
+- **إدارة المستخدمين** والصلاحيات
+- **سياسات الأمان** وكلمات المرور
+- **النسخ الاحتياطي** التلقائي
+- **إعدادات التخصيص** (اللغة، العملة، المنطقة الزمنية)
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 🛠️ التقنيات المستخدمة
 
-### `npm run eject`
+### Frontend Framework
+- **React 19** - أحدث إصدار من React
+- **TypeScript** - للكتابة ا��آمنة والموثوقة
+- **Tailwind CSS** - للتصميم السريع والمرن
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+### State Management
+- **Zustand** - إدارة حالة بسيطة وقوية
+- **Immer** - للتحديثات غير المتغيرة
+- **Persist** - لحفظ البيانات محلياً
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### UI Components
+- **PrimeReact** - مكتبة مكونات UI احترافية
+- **PrimeIcons** - مجموعة أيقونات شاملة
+- **PrimeFlex** - نظام CSS Grid مرن
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+### Data Validation
+- **Zod** - التحقق من صحة البيانات
+- **React Hook Form** - إدارة النماذج المتقدمة
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+### Maps & Location
+- **Google Maps API** - للخرائط والتتبع
+- **Geolocation API** - لتحديد المواقع
 
-## Learn More
+### Development Tools
+- **ESLint** - لفحص جودة الكود
+- **Prettier** - لتنسيق الكود
+- **Husky** - لـ Git hooks
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## 🚀 التشغيل والتطوير
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### متطلبات النظام
+- Node.js 18+ 
+- npm أو yarn
+- مفتاح Google Maps API
+
+### التثبيت
+```bash
+# استنساخ المشروع
+git clone [repository-url]
+cd truck-tracer-sa-ts-zustand-zod
+
+# تثبيت التبعيات
+npm install
+
+# إعداد متغيرات البيئة
+cp .env.example .env
+# أضف مفتاح Google Maps API في ملف .env
+```
+
+### التشغيل
+```bash
+# تشغي�� وضع التطوير
+npm start
+
+# بناء للإنتاج
+npm run build
+
+# تشغيل الاختبارات
+npm test
+```
+
+## 🎨 التصميم والواجهة
+
+### نظام الألوان
+- **الأزرق**: `#3b82f6` - اللون الأساسي
+- **الأخضر**: `#10b981` - للحالات الإيجابية
+- **الأصفر**: `#f59e0b` - للتحذيرات
+- **الأحمر**: `#ef4444` - للأخطاء والحالات الحرجة
+
+### الخطوط
+- **Cairo** - الخط الأساسي للنصوص العربية
+- **Monospace** - للأرقام والأكواد
+
+### التصميم المتجاوب
+- **Mobile First** - مصمم للهواتف أولاً
+- **Responsive Design** - يتكيف مع جميع أحجام الشاشات
+- **Touch Friendly** - سهل الاستخدام على الأجهزة اللمسية
+
+## 🔧 الإعدادات والتخصيص
+
+### متغيرات البيئة
+```env
+REACT_APP_GOOGLE_MAPS_API_KEY=your_google_maps_api_key
+REACT_APP_API_BASE_URL=http://localhost:3001
+REACT_APP_ENVIRONMENT=development
+```
+
+### حسابات تجريبية
+```
+مدير النظام:
+البريد: admin@trucktracer.com
+كلمة المرور: admin123
+
+مدير العمليات:
+البريد: manager@trucktracer.com
+كلمة المرور: manager123
+
+سائق:
+البريد: driver@trucktracer.com
+كلمة المرور: driver123
+```
+
+## 📱 الميزات المتقدمة
+
+### إمكانية الوصول (Accessibility)
+- **ARIA Labels** - لقارئات الشاشة
+- **Keyboard Navigation** - التنقل بلوحة المفاتيح
+- **High Contrast** - دعم الألوان عالية التباين
+- **Screen Reader** - دعم قارئات الشاشة
+
+### الأداء
+- **Code Splitting** - تقسيم الكود للتحميل السريع
+- **Lazy Loading** - تحميل المكونات عند الحاجة
+- **Memoization** - تحسين الأداء بالذاكرة المؤقتة
+- **Bundle Optimization** - تحسين حجم الملفات
+
+### الأمان
+- **Input Validation** - التحقق من صحة المدخلات
+- **XSS Protection** - حماية من هجمات XSS
+- **CSRF Protection** - حماية من هجمات CSRF
+- **Secure Headers** - رؤوس أمان HTTP
+
+## 🌟 أفضل الممارسات المطبقة
+
+### هيكل الكود
+- **Component-Based Architecture** - هيكل مبني على المكونات
+- **Custom Hooks** - خطافات مخصصة لإعادة الاستخدام
+- **Type Safety** - أمان الأنواع مع TypeScript
+- **Error Boundaries** - معالجة الأخطاء المتقدمة
+
+### إدارة الحالة
+- **Centralized State** - حالة مركزية مع Zustand
+- **Immutable Updates** - تحديثات غير متغيرة
+- **Optimistic Updates** - تحديثات متفائلة للاستجابة السريعة
+- **Persistence** - حفظ الحالة محلياً
+
+### تجربة المستخدم
+- **Loading States** - حالات التحميل الواضحة
+- **Error Handling** - معالجة الأخطاء بطريقة ودية
+- **Feedback Messages** - رسائل تأكيد واضحة
+- **Smooth Animations** - انتقالات سلسة
+
+## 📋 خطة التطوير المستقبلية
+
+### المرحلة القادمة
+- [ ] تطبيق الهاتف المحمول (React Native)
+- [ ] إشعارات فورية (Push Notifications)
+- [ ] تتبع GPS حقيقي
+- [ ] تكامل مع أنظمة ERP
+- [ ] ذكاء اصطناعي لتحسين المسارات
+
+### تحسينات مخططة
+- [ ] وضع الظلام (Dark Mode)
+- [ ] دعم لغات إضافية
+- [ ] تصدير تقارير متقدمة
+- [ ] تكامل مع أنظمة الدفع
+- [ ] API للتطبيقات الخارجية
+
+## 🤝 المساهمة
+
+نرحب بالمساهمات! يرجى قراءة دليل المساهمة قبل إرسال Pull Request.
+
+## 📄 الترخيص
+
+هذا المشروع مرخص تحت رخصة MIT - انظر ملف [LICENSE](LICENSE) للتفاصيل.
+
+## 📞 الدعم والتواصل
+
+- **البريد الإلكتروني**: support@trucktracer.com
+- **الهاتف**: +966112345678
+- **الموقع**: [www.trucktracer.com](https://www.trucktracer.com)
+
+---
+
+**تم تطوير هذا النظام بعناية فائقة لتلبية احتياجات شركات النقل في المملكة العربية السعودية والمنطقة العربية.**
